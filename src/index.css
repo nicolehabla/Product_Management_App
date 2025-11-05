@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom styles */
+:root{
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+body { @apply bg-slate-50 text-slate-900; }
+
+/* small utility for card image */
+.card-img { @apply w-full h-44 object-cover rounded-lg; }
